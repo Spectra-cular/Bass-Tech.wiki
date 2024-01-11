@@ -1,10 +1,10 @@
 ## Welcome to the Bass-Tech wiki!
+## Note Management System
 
-## Welcome to [Project/Repository Name] Wiki
 ### **Introduction**
-Hello and welcome to the official Wiki for [Project/Repository Name]! This Wiki serves as a comprehensive resource to help you understand and contribute to our project. Whether you're a developer, contributor, or just curious about what we're working on, you'll find valuable information and documentation here.
+Hello and welcome to the official Wiki for _Note Management System_ This Wiki serves as a comprehensive resource to help you understand and contribute to our project. Whether you're a developer, contributor, or just curious about what we're working on, you'll find valuable information and documentation here.
 
-### **About [Project/Repository Name]**
+### **About Note Management System**
 [Provide a brief description of your project or repository. Highlight its purpose, goals, and significance. Mention any key technologies or frameworks used.]
 
 ### **Table of Contents:** Find an organized list of articles and topics in the [Table of Contents](link to TOC) section.
