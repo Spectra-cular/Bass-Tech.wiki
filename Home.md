@@ -11,7 +11,7 @@ Hello and welcome to the official Wiki for _Note Management System_ This Wiki se
 
 ### **Getting Started:** If you're new to [Project/Repository Name], check out the [Getting Started](link to getting started) guide for a quick introduction.
 
-###** Contributing:** Interested in contributing? Learn how you can get involved in the [Contribution Guidelines](link to contribution guidelines) section.
+### ** Contributing:** Interested in contributing? Learn how you can get involved in the [Contribution Guidelines](link to contribution guidelines) section.
 
 ### **FAQs:** Have questions? Check our [FAQs](link to FAQs) for answers to common queries.
 
